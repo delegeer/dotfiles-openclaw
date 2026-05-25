@@ -1,0 +1,14 @@
+# requirements.txt — 量化环境依赖
+# 安装: pip3 install -r requirements.txt
+akshare==1.18.55
+pandas==2.0.3
+numpy==1.26.4
+requests==2.31.0
+tushare==1.4.29
+APScheduler==3.10.4
+fastapi==0.110.0
+pymysql==1.1.1
+pymongo==4.10
+# pymongo 驱动
+# MongoDB连接: pip install pymongo
+# MySQL连接: pip install pymysql
